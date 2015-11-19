@@ -1,4 +1,4 @@
-### Issues
+### Remaining issues
 
 * The draft of the ontology needs to be improved in terms of classes, properties and documentation of what has already been produced. 
 * We have started by defining queries of pairwise paralogs and orthologs, but other relations and concepts like in-paralogs, out-paralogs, etc. could be defined and encoded as queries. 
