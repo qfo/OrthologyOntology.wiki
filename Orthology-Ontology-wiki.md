@@ -1,4 +1,4 @@
-### Activities
+### Previous activities
 * [Activities in BioHackathon 2014](https://github.com/dbcls/bh14/wiki/Ortholog-phylogenomic-databases)
 * [Activities in BioHackathon 2015](https://github.com/dbcls/bh15/wiki/Test-Orthology-Datasets)
 
