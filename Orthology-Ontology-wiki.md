@@ -1,3 +1,6 @@
+### Activities
+* [BioHackathon 2014](https://github.com/dbcls/bh14/wiki/Ortholog-phylogenomic-databases)
+
 ### Remaining issues
 
 * The draft of the ontology needs to be improved in terms of classes, properties and documentation of what has already been produced. 
