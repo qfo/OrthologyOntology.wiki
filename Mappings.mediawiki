@@ -1,7 +1,10 @@
 The following table summarizes the mappings between corresponding terms from the previous ontologies ('''OGO''', '''OrthO''') and the current '''Orthology Ontology'''.
 
 {| border = "1" cellspacing="0" cellpadding="1"
-! !! OGO !! OrthO !! Orthology Ontology
+! 
+! OGO 
+! OrthO 
+! Orthology Ontology
 |-
 | rowspan="11" | Class
 | 
