@@ -1,9 +1,5 @@
 The following table summarizes mappings between the corresponding terms from the previous ontologies ('''OGO''', '''OrthO''') and the current '''Orthology Ontology'''.
 
-This correspondence table will be helpful in '''data migration''' replacing previous ontologies with the new ontology.
-Although the OrthO includes other terms that are not shown in this table, they have not been used in practice; thus, they were omitted from this table.
-
-
 {| 
 ! 
 ! OGO 
@@ -79,3 +75,8 @@ Although the OrthO includes other terms that are not shown in this table, they h
 | ''sio:SIO_010079'' ("''encoded by''")
 |-
 |}
+
+This correspondence table will be helpful in '''data migration''' replacing previous ontologies with the new ontology.
+Although the OrthO includes other terms that are not shown in this table, they have not been used in practice; thus, they were omitted from this table.
+
+Comparison between OGO and OrthO was [http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0122802 previously performed] ([http://journals.plos.org/plosone/article/asset?unique&id=info:doi/10.1371/journal.pone.0122802.s004 table]).
