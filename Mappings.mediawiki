@@ -1,6 +1,6 @@
 The following table summarizes mappings between the corresponding terms from the previous ontologies ('''OGO''', '''OrthO''') to the current '''Orthology Ontology'''.
 
-This correspondence table will be helpful in '''data migration''' replacing previous ontologies with the new ontology.
+This table will be helpful for replacing previous ontologies with the new ontology.
 Although the OrthO includes other terms that are not shown in this table, they have not been used in practice; thus, they were omitted from this table.
 
 {| 
