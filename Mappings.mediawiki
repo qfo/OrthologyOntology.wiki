@@ -1,77 +1,77 @@
 The following table summarizes the mappings between corresponding terms from the previous ontologies ('''OGO''', '''OrthO''') and the current '''Orthology Ontology'''.
 
-{| border = "1" cellspacing="0" cellpadding="1"
+{| 
 ! 
 ! OGO 
 ! OrthO 
 ! Orthology Ontology
 |-
-| rowspan="11" | Class
+! rowspan="11" | Class
 | 
-| Dataset
-| OrthologyDataset
+| ''Dataset''
+| ''OrthologyDataset''
 |-
 | 
-| HomologGroup
-| HomologsCluster
+| ''HomologGroup''
+| ''HomologsCluster''
 |-
-| Cluster
-| OrthologGroup
-| OrthologsCluster
-|-
-| 
-| ParalogGroup
-| ParalogsCluster
+| ''Cluster''
+| ''OrthologGroup''
+| ''OrthologsCluster''
 |-
 | 
+| ''ParalogGroup''
+| ''ParalogsCluster''
+|-
 | 
-| GeneTreeNode
+| 
+| ''GeneTreeNode''
 |-
 |
-| SequenceUnit
-| SequenceUnit
+| ''SequenceUnit''
+| ''SequenceUnit''
 |-
-| Gene
-| Gene
-| Gene
+| ''Gene''
+| ''Gene''
+| ''Gene''
 |-
-| Protein
-| Protein
-| Protein
-|-
-| 
-| 
-| Subgene
+| ''Protein''
+| ''Protein''
+| ''Protein''
 |-
 | 
-| Organism
-| rowspan="2" | ncbit:organism
+| 
+| ''Subgene''
 |-
 | 
-| Taxon
-|-
-| rowspan="6" | Property
-| 
-| inDataset
-| void:inDataset
-|-
-| hasOrthologous
-| member
-| hasHomologous
+| ''Organism''
+| rowspan="2" | ''ncbit:organism''
 |-
 | 
-| organism
-| rowspan="2" | obo:RO_0002162 ("in taxon")
+| ''Taxon''
+|-
+! rowspan="6" | ''Property''
+| 
+| ''inDataset''
+| ''void:inDataset''
+|-
+| ''hasOrthologous''
+| ''member''
+| ''hasHomologous''
+|-
+| 
+| ''organism''
+| rowspan="2" | ''obo:RO_0002162'' ("''in taxon''")
 |-
 |
-| taxon
+| ''taxon''
 |-
-| isTranslatedTo
-| protein
-| sio:SIO_010078 ("encodes")
+| ''isTranslatedTo''
+| ''protein''
+| ''sio:SIO_010078'' ("''encodes''")
 |-
 |
-| gene
-| sio:SIO_010079 ("encoded by")
+| ''gene''
+| ''sio:SIO_010079'' ("''encoded by''")
 |-
 |}
