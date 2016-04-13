@@ -1,6 +1,6 @@
-The following table summarizes mappings between the corresponding terms from the previous ontologies ('''OGO''', '''OrthO''') to the current '''Orthology Ontology'''.
+The following table summarizes mappings of corresponding terms between the previous ontologies ('''OGO''', '''OrthO''') and the current '''Orthology Ontology'''.
 
-This table will be helpful for replacing previous ontologies with the new ontology.
+This table will help replace the previous ontologies with the new ontology.
 Although the OrthO includes other terms that are not shown in this table, they have not been used in practice; thus, they were omitted from this table.
 
 {| 
@@ -79,8 +79,8 @@ Although the OrthO includes other terms that are not shown in this table, they h
 |-
 |}
 
-This correspondence table will help the ontology users in catching up the ''evolution'' of target ontologies and working on subsequent data migration.
+This correspondence table will help the ontology users in catching up the "evolution" of target ontologies and working on subsequent data migration.
 
-About the ontology evolution: in fact, the most basic idea for representing the orthologs cluster traces back to OGO. Subsequently, OrthO included other ideas, such as paralog and homolog (detailed comparison between OGO and OrthO was performed in the [http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0122802 OrthO paper]). Based on the recognition that not the distinct researchers’ but a community-oriented approach is crucial toward the ontology standardization, the current ontology was constructed, where the terms were reconsidered based on the community-oriented collaboration while maximizing reuse of existing useful concepts. Furthermore, the core concepts including the orthologs cluster are now described from evolutionary perspectives by using OWL axioms. Development of the ontology with enhanced consensus and semantics will be a cornerstone for the ontology data standardization.
+'''Ontology evolution''': in fact, the most basic idea for representing the orthologs cluster traces back to OGO. Subsequently, OrthO included other ideas, such as paralog and homolog (detailed comparison between OGO and OrthO was performed in the [http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0122802 OrthO paper]). Based on the recognition that not the distinct researchers’ but a community-oriented approach is crucial toward the ontology standardization, the current ontology was constructed, where the terms were reconsidered based on the community-oriented collaboration while maximizing reuse of existing useful concepts. Furthermore, the core concepts including the orthologs cluster are now described from evolutionary perspectives by using OWL axioms. Development of the ontology with enhanced consensus and semantics will be a cornerstone for the ontology data standardization.
 
-About the data migration: accompanying the ontology evolution, data migration is an important issue to be addressed. By virtue of the mappings between corresponding terms of ontologies, users of the new ontology can extract the corresponding knowledge from the data described in previous ontologies, if OWL-based inference are available in the database management system. 
+'''Data migration''': accompanying the ontology evolution, data migration is an important issue to be addressed. By virtue of the mappings between corresponding terms of ontologies, users of the new ontology can extract the corresponding knowledge from the data described in previous ontologies, if OWL-based inference are available in the database management system. 
