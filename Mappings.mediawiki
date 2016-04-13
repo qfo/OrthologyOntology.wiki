@@ -1,14 +1,74 @@
+The following table summarizes the mappings between corresponding terms from the previous ontologies ('''OGO''', '''OrthO''') and the current '''Orthology Ontology'''.
+
 {| border = "1" cellspacing="0" cellpadding="1"
-! Graph name !! Data dump !! Description !! Triples
+! !! OGO !! OrthO !! Orthology Ontology
 |-
-| http''':'''//mbgd.genome.ad.jp/rdf/resource/default || http://mbgd.genome.ad.jp/rdf/archive/2015-01/default.ttl.gz || RDF representation of ortholog groups in MBGD. || style="text-align:right;" | 66,919,315
+| rowspan="11" | Class
+| 
+| Dataset
+| OrthologyDataset
 |-
-| http''':'''//mbgd.genome.ad.jp/rdf/resource/gene || http://mbgd.genome.ad.jp/rdf/archive/2015-01/gene.ttl.gz || RDF representation of genes in MBGD. || style="text-align:right;" | 1,512,035,776
+| 
+| HomologGroup
+| HomologsCluster
 |-
-| http''':'''//mbgd.genome.ad.jp/rdf/resource/organism || http://mbgd.genome.ad.jp/rdf/archive/2015-01/organism.ttl.gz || RDF representation of organism in MBGD. || style="text-align:right;" | 412,823
+| Cluster
+| OrthologGroup
+| OrthologsCluster
 |-
-| http''':'''//mbgd.genome.ad.jp/rdf/resource/nucseq || http://mbgd.genome.ad.jp/rdf/archive/2015-01/nucseq.ttl.gz || RDF representation of chromosomes and plasmids in MBGD. || style="text-align:right;" | 20,762,377
+| 
+| ParalogGroup
+| ParalogsCluster
 |-
-| http''':'''//mbgd.genome.ad.jp/rdf/resource/xref_uniprot || http://mbgd.genome.ad.jp/rdf/archive/2015-01/xref_uniprot.ttl.gz || RDF representation of cross-references from MBGD to UniProt. || style="text-align:right;" | 8,887,636
+| 
+| 
+| GeneTreeNode
+|-
+|
+| SequenceUnit
+| SequenceUnit
+|-
+| Gene
+| Gene
+| Gene
+|-
+| Protein
+| Protein
+| Protein
+|-
+| 
+| 
+| Subgene
+|-
+| 
+| Organism
+| rowspan="2" | ncbit:organism
+|-
+| 
+| Taxon
+|-
+| rowspan="6" | Property
+| 
+| inDataset
+| void:inDataset
+|-
+| hasOrthologous
+| member
+| hasHomologous
+|-
+| 
+| organism
+| rowspan="2" | obo:RO_0002162 ("in taxon")
+|-
+|
+| taxon
+|-
+| isTranslatedTo
+| protein
+| sio:SIO_010078 ("encodes")
+|-
+|
+| gene
+| sio:SIO_010079 ("encoded by")
 |-
 |}
