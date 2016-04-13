@@ -50,7 +50,7 @@ The following table summarizes the mappings between corresponding terms from the
 | 
 | ''Taxon''
 |-
-! rowspan="6" | ''Property''
+! rowspan="6" | Property
 | 
 | ''inDataset''
 | ''void:inDataset''
