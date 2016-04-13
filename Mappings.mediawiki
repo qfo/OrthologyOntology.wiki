@@ -1,4 +1,14 @@
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+{| border = "1" cellspacing="0" cellpadding="1"
+! Graph name !! Data dump !! Description !! Triples
+|-
+| http''':'''//mbgd.genome.ad.jp/rdf/resource/default || http://mbgd.genome.ad.jp/rdf/archive/2015-01/default.ttl.gz || RDF representation of ortholog groups in MBGD. || style="text-align:right;" | 66,919,315
+|-
+| http''':'''//mbgd.genome.ad.jp/rdf/resource/gene || http://mbgd.genome.ad.jp/rdf/archive/2015-01/gene.ttl.gz || RDF representation of genes in MBGD. || style="text-align:right;" | 1,512,035,776
+|-
+| http''':'''//mbgd.genome.ad.jp/rdf/resource/organism || http://mbgd.genome.ad.jp/rdf/archive/2015-01/organism.ttl.gz || RDF representation of organism in MBGD. || style="text-align:right;" | 412,823
+|-
+| http''':'''//mbgd.genome.ad.jp/rdf/resource/nucseq || http://mbgd.genome.ad.jp/rdf/archive/2015-01/nucseq.ttl.gz || RDF representation of chromosomes and plasmids in MBGD. || style="text-align:right;" | 20,762,377
+|-
+| http''':'''//mbgd.genome.ad.jp/rdf/resource/xref_uniprot || http://mbgd.genome.ad.jp/rdf/archive/2015-01/xref_uniprot.ttl.gz || RDF representation of cross-references from MBGD to UniProt. || style="text-align:right;" | 8,887,636
+|-
+|}
