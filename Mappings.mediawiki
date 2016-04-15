@@ -1,7 +1,7 @@
 The following table summarizes mappings of corresponding terms between the previous ontologies ('''OGO''', '''OrthO''') and the current '''Orthology Ontology (ORTH)'''.
 
 This table will help replace the previous ontologies with the new ontology.
-Although the OrthO includes other terms that are not shown in this table, they have not been used in practice; thus, they were omitted from this table.
+Although the OrthO includes other terms that are not shown in this table, they have not been used in practice; thus, they were omitted from this table. The replacement of OrthO with ORTH is straightforward as the current ontology covers the previously used concepts.
 
 {| 
 ! 
