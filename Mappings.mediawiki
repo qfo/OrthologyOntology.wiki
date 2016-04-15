@@ -79,10 +79,10 @@ Although the OrthO includes other terms that are not shown in this table, they h
 |-
 |}
 
-'''Name spaces'''
-* '''OGO''' http://miuras.inf.um.es/ontologies/OGO.owl#
-* '''Orth''' http://purl.jp/bio/11/orth#
-* '''ORTH''' http://purl.org/net/orth#
+Name spaces
+* OGO http://miuras.inf.um.es/ontologies/OGO.owl#
+* Orth http://purl.jp/bio/11/orth#
+* ORTH http://purl.org/net/orth#
 
 This correspondence table will help the ontology users in catching up the "evolution" of target ontologies and working on subsequent data migration.
 
