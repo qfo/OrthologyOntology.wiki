@@ -9,11 +9,6 @@ Although the OrthO includes other terms that are not shown in this table, they h
 ! OrthO 
 ! Orthology Ontology <br> (ORTH)
 |-
-! Name space
-| http://miuras.inf.um.es/ontologies/OGO.owl#
-| http://purl.jp/bio/11/orth#
-|  http://purl.org/net/orth#
-|-
 ! rowspan="11" | Class
 | 
 | ''Dataset''
@@ -83,6 +78,11 @@ Although the OrthO includes other terms that are not shown in this table, they h
 | ''sio:SIO_010079'' ("''encoded by''")
 |-
 |}
+
+'''Name spaces'''
+* '''OGO''' http://miuras.inf.um.es/ontologies/OGO.owl#
+* '''Orth''' http://purl.jp/bio/11/orth#
+* '''ORTH''' http://purl.org/net/orth#
 
 This correspondence table will help the ontology users in catching up the "evolution" of target ontologies and working on subsequent data migration.
 
